@@ -4,61 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Barnacles — Privacy Policy</title>
-<meta name="description" content="The Barnacles privacy policy. No accounts, no ads, no analytics, no database.">
+<meta name="description" content="The Barnacles privacy policy. No accounts, no ads, anonymous usage analytics.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <a class="back" href="./">&larr; Barnacles</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 15 September 2026</p>
-
-  <p>Barnacles is a dice game. It has no accounts, no ads, and no analytics. This
-  policy describes everything it does with information, which is very little.</p>
-
+  <p class="updated">Last updated: 28 December 2026</p>
+  <p>Barnacles is a dice game. It has no accounts and no ads. It does collect anonymous usage analytics, described below. This policy describes everything it does with information.</p>
   <h2>What leaves your device</h2>
   <p>When you host or join an online game, two things are sent to the Barnacles server:</p>
   <ul>
-    <li><strong>The username you type.</strong> You choose it, it isn't verified, and it
-      doesn't need to be your real name. The other players at your table see it.</li>
-    <li><strong>An identifier generated on your device.</strong> A random value created the
-      first time you open the app. It isn't your Apple ID, your phone number, your email,
-      or an advertising identifier, and it isn't shared with anyone else.</li>
+    <li><strong>The username you type.</strong> You choose it, it isn't verified, and it doesn't need to be your real name. The other players at your table see it.</li>
+    <li><strong>An identifier generated on your device.</strong> A random value created the first time you open the app. It isn't your Apple ID, your phone number, your email, or an advertising identifier, and it isn't shared with anyone else.</li>
   </ul>
   <p>Both are used for one thing: keeping track of who is sitting at which seat during a game.</p>
-
+  <h2>Usage analytics</h2>
+  <p>To learn how the game is played and where it's confusing, the app sends usage events to PostHog, an analytics service. These record what you tap and how a game goes: which screens you open, the dice you roll and keep, when you bank or hit Barnacles, how long turns and games take, who won, and connection problems. Each event carries the same device-generated identifier described above, the app version, and basic device information (model, iOS version, language). PostHog derives an approximate location from your IP address.</p>
+  <p>Analytics never include the username you type or anything else you type. Room codes are included, since they're random and only last as long as a game.</p>
+  <p>This information isn't linked to your Apple ID, phone number or email, isn't combined with data from other apps or companies, and isn't used for advertising. PostHog processes it on our behalf.</p>
   <h2>What we keep</h2>
-  <p>Nothing, beyond the life of the game.</p>
-  <p>The server holds games in memory and has no database. When a room empties, the game and
-  everything in it is gone. We don't write it to disk, back it up, or send it anywhere.</p>
-
+  <p>The game server keeps nothing beyond the life of the game. It holds games in memory and has no database. When a room empties, the game and everything in it is gone.</p>
+  <p>Usage analytics are kept by PostHog under its retention settings for our project. To have the analytics for your device deleted, email us; we'll ask for the identifier, which we can help you find.</p>
   <h2>What stays on your device</h2>
   <ul>
     <li>Your username, so you don't retype it</li>
     <li>Your device-generated identifier</li>
-    <li>A token for each room you've joined, so a dropped connection can reclaim your seat
-      instead of being refused</li>
+    <li>A token for each room you've joined, so a dropped connection can reclaim your seat instead of being refused</li>
     <li>Whether you've turned sound off</li>
   </ul>
   <p>All of it is removed when you delete the app.</p>
-
   <h2>What we don't do</h2>
   <ul>
-    <li>No analytics or crash reporting</li>
     <li>No advertising, and no advertising identifiers</li>
     <li>No tracking, across apps or anywhere else</li>
-    <li>No third-party SDKs</li>
-    <li>No selling or sharing of information, because there's nothing to sell</li>
+    <li>The only third-party SDK is PostHog, for the analytics above</li>
+    <li>No selling of information</li>
     <li>Nothing is knowingly collected from children</li>
   </ul>
-
   <h2>Playing alone</h2>
-  <p>Solo games run entirely on your device and send nothing at all. You don't need a
-  username and you don't need a connection.</p>
-
+  <p>Solo games run entirely on your device and need no connection or username. Usage analytics are still sent when a connection is available.</p>
   <h2>Changes</h2>
   <p>If this policy changes, the date at the top changes with it.</p>
-
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:arthur8564@gmail.com">arthur8564@gmail.com</a></p>
 

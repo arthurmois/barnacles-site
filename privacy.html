@@ -34,6 +34,12 @@ during a game.</p>
   <p>If you poke someone or send a reaction, the server passes it to the table and
 doesn't store it.</p>
 
+  <p><strong>If you allow notifications,</strong> your phone gets an address from Apple, called a push
+token, and the app sends it to our server when you join a game. When someone pokes
+you, the server uses it to send one notification through Apple, with the username of
+whoever poked you and the room code. The token is held in memory and gone when the
+room closes. You can turn notifications off in your phone's Settings.</p>
+
   <p><strong>Chat messages</strong> go to everyone at your table. The server replaces bad words with
 stars and holds a game's latest 50 messages in memory, so people who join or
 reconnect can catch up. They're gone when the room closes, and never saved to an
